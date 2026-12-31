@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "gulp": "^5.0.0",
     "gulp-sass": "^5.1.0",
     "postcss": "^8.4.47",
